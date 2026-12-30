@@ -1,0 +1,40 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #233238;
+  background: #f1f5f3;
+  font-synthesis: none;
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+.page { width: min(100% - 32px, 680px); margin: 64px auto; }
+.page-header { margin-bottom: 28px; }
+.eyebrow { color: #377c64; font-size: 13px; font-weight: 650; margin: 0 0 5px; }
+h1 { margin: 0; font-size: clamp(30px, 7vw, 42px); line-height: 1.15; letter-spacing: -0.035em; }
+.subtitle { margin: 10px 0 0; color: #63716b; }
+.panel { background: white; border: 1px solid #dfe8e3; border-radius: 16px; padding: 24px; margin-bottom: 16px; }
+label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.form-row { display: flex; gap: 10px; }
+input, button { font: inherit; border-radius: 8px; }
+input { width: 100%; min-width: 0; color: #233238; background: #fff; padding: 11px 12px; border: 1px solid #cad7d0; }
+input:focus { outline: 2px solid #71ab93; outline-offset: 1px; }
+button { cursor: pointer; white-space: nowrap; border: 1px solid transparent; color: white; background: #29765b; padding: 11px 18px; font-weight: 600; }
+button:hover:enabled { background: #1e5c46; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.list-header { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+h2 { font-size: 20px; margin: 0; }
+.count { font-size: 13px; color: #3a715c; background: #e7f2eb; padding: 2px 9px; border-radius: 99px; }
+.search-label { color: #53665e; }
+.task-list { list-style: none; padding: 0; margin: 16px 0 0; }
+.task-list li { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid #e8edeb; overflow-wrap: anywhere; }
+.task-dot { display: inline-block; flex: 0 0 8px; height: 8px; border-radius: 50%; background: #4a9477; }
+.empty { color: #6a7771; padding: 16px 0 4px; margin: 0; }
+.error { margin: 12px 0 0; color: #a62f37; font-size: 14px; }
+.secondary { color: #29765b; background: white; border-color: #29765b; margin-top: 12px; }
+.secondary:hover:enabled { color: white; }
+@media (max-width: 480px) {
+  .page { margin: 30px auto; }
+  .panel { padding: 18px; }
+  .form-row { flex-direction: column; }
+}
