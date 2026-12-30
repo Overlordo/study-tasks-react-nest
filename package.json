@@ -1,0 +1,13 @@
+{
+  "name": "study-tasks-react-nest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "build": "npm run build -w server && npm run build -w client",
+    "test:logic": "node --experimental-strip-types --test tests/logic.test.ts",
+    "test:api": "node scripts/check-api.mjs"
+  },
+  "engines": { "node": ">=22.6.0" }
+}
